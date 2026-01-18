@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Maritime 5.0 – Integrated Intelligence & AI Factory</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{margin:0;font-family:Poppins;background:#050b16;color:#eaf4ff}
+header{background:linear-gradient(120deg,#06142b,#0a2a52,#0e4b87);padding:90px 20px;text-align:center}
+header h1{font-size:3rem;margin-bottom:10px}
+header p{max-width:1000px;margin:auto;font-size:1.1rem;opacity:.9}
+section{padding:70px 10%;border-bottom:1px solid #0f2545}
+h2{color:#00d4ff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
+.card{background:#0b1d36;padding:22px;border-radius:16px;box-shadow:0 0 25px rgba(0,150,255,.15);transition:.3s}
+.card:hover{transform:translateY(-6px)}
+.card h3{color:#00e1ff}
+.btn{display:inline-block;margin-top:12px;padding:9px 15px;border-radius:8px;background:#00b4ff;color:#001;font-weight:600;text-decoration:none;cursor:pointer}
+.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.85);justify-content:center;align-items:center;z-index:10}
+.modal-content{background:#081a30;padding:30px;max-width:900px;max-height:88vh;overflow:auto;border-radius:18px}
+.close{float:right;font-size:22px;cursor:pointer;color:#00e1ff}
+footer{background:#020813;padding:40px;text-align:center;font-size:.9rem;opacity:.8}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>⚓ MARITIME 5.0</h1>
+<p><b>Integrated Maritime Intelligence Ecosystem + AI Knowledge Factory</b><br>
+Human in Command • Autonomous by System • Powered by Data • Sustained by Education</p>
+</header>
+
+<section>
+<h2>🌐 Maritime 5.0 Ecosystem</h2>
+<div class="grid">
+<div class="card"><h3>🧠 Maritime Intelligence System</h3><p>Fleet brain, AI decision center, digital twin, predictive & regulatory intelligence.</p><button class="btn" onclick="openModal('m1')">Buka</button></div>
+<div class="card"><h3>👁 Sensor & Ocean Perception</h3><p>Radar, AIS, satelit, drone, underwater system, smart port sensor.</p><button class="btn" onclick="openModal('m2')">Buka</button></div>
+<div class="card"><h3>🤖 Autonomous & Robotic System</h3><p>Autonomous vessel, AUV/ROV, robotic port, smart shipyard.</p><button class="btn" onclick="openModal('m3')">Buka</button></div>
+<div class="card"><h3>🧬 Maritime Neural Network</h3><p>5G maritime, satcom, cyber-physical integration, edge AI.</p><button class="btn" onclick="openModal('m4')">Buka</button></div>
+<div class="card"><h3>🩸 Data & Energy Flow</h3><p>Ocean big data, fleet data lake, AI pipeline, green energy intelligence.</p><button class="btn" onclick="openModal('m5')">Buka</button></div>
+</div>
+</section>
+
+<section>
+<h2>🏗 RAFAEL MARITIME AI FACTORY</h2>
+<div class="grid">
+<div class="card"><h3>📘 Ebook & Knowledge Factory</h3><p>Pabrik konten maritim berbasis AI: ebook, modul, SOP, whitepaper.</p><button class="btn" onclick="openModal('f1')">Detail</button></div>
+<div class="card"><h3>🧠 Ternak AI Production System</h3><p>AI sebagai konsultan industri, bukan sekadar penulis.</p><button class="btn" onclick="openModal('f2')">Detail</button></div>
+<div class="card"><h3>🏭 Industrial Digital Products</h3><p>Kurikulum, training system, SOP enterprise, maritime intelligence tools.</p><button class="btn" onclick="openModal('f3')">Detail</button></div>
+<div class="card"><h3>🌍 Rafael Maritime Intelligence Ecosystem</h3><p>Blueprint peradaban kecil: edukasi, industri, teknologi, data.</p><button class="btn" onclick="openModal('f4')">Detail</button></div>
+</div>
+</section>
+
+<section>
+<h2>🏛 Peran Nasional & Global</h2>
+<div class="grid">
+<div class="card"><h3>Universitas & Riset</h3><p>AI maritime, autonomous system, ocean tech.</p><button class="btn" onclick="openModal('e1')">Detail</button></div>
+<div class="card"><h3>Politeknik & Vokasi</h3><p>Operator masa depan, system controller, maintenance AI.</p><button class="btn" onclick="openModal('e2')">Detail</button></div>
+<div class="card"><h3>Pemerintah & Regulasi</h3><p>Sandbox MASS, roadmap, standardisasi.</p><button class="btn" onclick="openModal('e3')">Detail</button></div>
+<div class="card"><h3>Industri & Startup</h3><p>Shipyard, smart port, AI maritime, cyber & satelit.</p><button class="btn" onclick="openModal('e4')">Detail</button></div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Rafael Maritime Knowledge Factory<br>
+Maritime 5.0 – AI Ocean Civilization Program</p>
+</footer>
+
+<!-- ================= MODAL CONTENT ================= -->
+
+<div id="m1" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('m1')">✖</span>
+<h2>🧠 Maritime Intelligence System</h2>
+<p>Inti Maritime 5.0. Sistem otak yang menghubungkan kapal, pelabuhan, data, manusia, dan AI.</p>
+<ul>
+<li>Fleet Digital Twin</li><li>AI Decision Support</li><li>Predictive Maintenance</li><li>Energy & Emission Intelligence</li><li>Regulatory Automation</li>
+</ul></div></div>
+
+<div id="m2" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('m2')">✖</span>
+<h2>👁 Sensor & Ocean Perception</h2>
+<ul>
+<li>Radar, AIS, Lidar, satelit</li>
+<li>Drone laut & udara</li>
+<li>Sonar & underwater acoustic</li>
+<li>Weather & oceanographic system</li>
+<li>Smart buoy & port sensor</li>
+</ul></div></div>
+
+<div id="m3" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('m3')">✖</span>
+<h2>🤖 Autonomous & Robotic System</h2>
+<ul>
+<li>Autonomous vessel</li>
+<li>Robotic port & crane</li>
+<li>AUV & ROV</li>
+<li>Remote Operation Center</li>
+<li>Automated shipyard</li>
+</ul></div></div>
+
+<div id="m4" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('m4')">✖</span>
+<h2>🧬 Maritime Neural Network</h2>
+<ul>
+<li>5G maritime & satcom</li>
+<li>Edge AI onboard</li>
+<li>Cyber-physical system</li>
+<li>Maritime cybersecurity mesh</li>
+</ul></div></div>
+
+<div id="m5" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('m5')">✖</span>
+<h2>🩸 Data & Energy Flow</h2>
+<ul>
+<li>Ocean big data</li>
+<li>Fleet data lake</li>
+<li>AI training pipeline</li>
+<li>Green maritime intelligence</li>
+</ul></div></div>
+
+<div id="f1" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('f1')">✖</span>
+<h2>📘 Ebook & Knowledge Factory</h2>
+<p>Pabrik intelektual berbasis AI. Bukan produksi buku, tapi produksi sistem pengetahuan.</p>
+<ul>
+<li>Ebook series Maritime 5.0</li>
+<li>Handbook industri</li>
+<li>Modul diklat & kampus</li>
+<li>SOP & checklist kapal</li>
+<li>Whitepaper & proposal nasional</li>
+</ul></div></div>
+
+<div id="f2" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('f2')">✖</span>
+<h2>🧠 Ternak AI Production System</h2>
+<p>AI diposisikan sebagai tim konsultan digital:</p>
+<ul>
+<li>AI konsep & sistem</li>
+<li>AI kurikulum & edukasi</li>
+<li>AI produk & monetisasi</li>
+<li>AI teknis & blueprint</li>
+<li>AI market & industri</li>
+</ul>
+<p>Hasilnya bukan file, tapi blueprint, platform, dan proposal industri.</p>
+</div></div>
+
+<div id="f3" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('f3')">✖</span>
+<h2>🏭 Industrial Digital Products</h2>
+<ul>
+<li>Maritime Intelligence System</li>
+<li>Smart Maritime Training Platform</li>
+<li>Digital Maritime SOP System</li>
+<li>AI Maritime Knowledge Base</li>
+<li>Simulation & decision support</li>
+</ul></div></div>
+
+<div id="f4" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('f4')">✖</span>
+<h2>🌍 Rafael Maritime Intelligence Ecosystem</h2>
+<p>Ekosistem terpadu: konten → sistem → produk → industri → kebijakan.</p>
+<ul>
+<li>AI factory</li>
+<li>Maritime 5.0 academy</li>
+<li>Industrial digital products</li>
+<li>National blueprint platform</li>
+</ul></div></div>
+
+<div id="e1" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('e1')">✖</span>
+<h2>Universitas & Riset</h2>
+<p>ITS, ITB, UI, UGM, UNDIP – pusat AI maritime, autonomous system, naval architecture, ocean technology.</p>
+</div></div>
+
+<div id="e2" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('e2')">✖</span>
+<h2>Politeknik & Vokasi</h2>
+<p>POLTEKPEL, STIP, PIP – pusat produksi SDM Maritime 5.0 dan ROC operator.</p>
+</div></div>
+
+<div id="e3" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('e3')">✖</span>
+<h2>Pemerintah & Regulasi</h2>
+<p>Kemenhub, BRIN, Kemendikbud, Bakamla – regulasi MASS, sandbox, roadmap nasional.</p>
+</div></div>
+
+<div id="e4" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('e4')">✖</span>
+<h2>Industri & Startup</h2>
+<p>Shipyard, smart port, AI maritime, drone ocean, cybersecurity maritime.</p>
+</div></div>
+
+<script>
+function openModal(id){document.getElementById(id).style.display="flex";}
+function closeModal(id){document.getElementById(id).style.display="none";}
+</script>
+
+</body>
+</html>
